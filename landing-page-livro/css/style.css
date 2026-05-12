@@ -1,0 +1,22 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(180deg,rgba(37, 35, 32, 1) 35%, rgba(70, 64, 53, 1) 80%);
+    max-width: 100vh;
+    
+}
+
+.navbar {
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+
+.capa-livro {
+    justify-content: center;
+    max-width: 100vh;
+}
