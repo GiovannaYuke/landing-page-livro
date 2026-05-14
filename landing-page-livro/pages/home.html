@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>A Menina que Roubava livros</title>
 
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="/landing-page-livro/css/style.css">
 </head>
 
 <body>
@@ -19,10 +19,10 @@
 
             <div class="navbar-botoes">
 
-                <button class="navbar-button">Capítulos</button>
-                <button class="navbar-button">Personagens</button>
-                <button class="navbar-button">Curiosidade</button>
-                <button class="navbar-button">Saiba Mais</button>
+                <a href="#" class="navbar-button">Capítulos</a>
+                <a href="#" class="navbar-button">Personagens</a>
+                <a href="#" class="navbar-button">Curiosidade</a>
+                <a href="#" class="navbar-button">Saiba Mais</a>
 
             </div>
 
@@ -35,7 +35,7 @@
                 <label for="pesquisa">
 
                     <input type="search" id="pesquisa">
-                    <img class="icon" src="images/icon-pesquisa.png">
+                    <img class="icon" src="/landing-page-livro/images/icon-pesquisa.png">
 
                 </label>
 
@@ -50,68 +50,78 @@
 
     <main>
 
-        <section class="capa-livro">
+        <div class="fundo">
 
-            <div class="capa-imagem">
+            <section class="capa-livro">
 
-                <figure>
-                    <img src="images/capa-livro.png">
-                </figure>
+                <div class="capa-imagem">
 
-            </div>
-
-        </section>
-
-        <section class="capitulo">
-
-            <div class="capitulo-grid">
-
-                <div class="capitulo-lista">
-
-                    <ul>
-                        <li> Capítulo 1
-                            <button>Ler</button>
-                        </li>
-
-                        <li> Capítulo 2
-                            <button>Ler</button>
-                        </li>
-
-                        <li> Capítulo 3
-                            <button>Ler</button>
-                        </li>
-
-                        <li> Capítulo 4
-                            <button>Ler</button>
-                        </li>
-
-                        <li> Capítulo 5
-                            <button>Ler</button>
-                        </li>
-
-                        <li> Capítulo 6
-                            <button>Ler</button>
-                        </li>
-                    </ul>
+                    <figure>
+                        <img src="images/capa-livro.png">
+                    </figure>
 
                 </div>
 
-            </div>
+            </section>
+
+            <section class="capitulo">
+
+                <div class="capitulo-grid">
+
+                    <div class="capitulo-lista">
+
+                        <ul>
+                            <li> Capítulo 1
+                                <a href="#">Ler</a href="#">
+                            </li>
+
+                            <li> Capítulo 2
+                                <a href="#">Ler</a href="#">
+                            </li>
+
+                            <li> Capítulo 3
+                                <a href="#">Ler</a href="#">
+                            </li>
+
+                            <li> Capítulo 4
+                                <a href="#">Ler</a href="#">
+                            </li>
+
+                            <li> Capítulo 5
+                                <a href="#">Ler</a href="#">
+                            </li>
+
+                            <li> Capítulo 6
+                                <a href="#">Ler</a href="#">
+                            </li>
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <section class="personagens">
+
+                <div class="perso-container">
+
+                    <div class="person-img">
+
+                    </div>
+
+                </div>
 
 
 
-        </section>
+            </section>
 
-        <section class="personagens">
-
-
-
-        </section>
-
-        <section class="curiosidade">
+            <section class="curiosidade">
 
 
-        </section>
+            </section>
+
+        </div>
 
     </main>
 
